@@ -29,6 +29,15 @@ Construir un entorno reproducible que represente una pequeña organización con 
 | Clientes | Windows de laboratorio |
 | Nube | Microsoft Azure, fase futura |
 
+## Empezar por el laboratorio mínimo
+
+1. Revisar el [diseño y plan de red](docs/arquitectura/arquitectura-inicial.md).
+2. Seguir la [guía reproducible y criterios de aceptación](labs/README.md): Debian, Samba AD, DNS, Kerberos, cliente Windows y diagnóstico.
+3. Registrar las salidas reales en una ficha de evidencia, sin publicar secretos ni datos de producción.
+4. Avanzar hacia grupos, archivos, auditoría y recuperación; Azure sigue siendo una fase de diseño futuro.
+
+La guía contiene instrucciones y criterios esperados, **no pruebas ejecutadas del dominio**. El repositorio incorpora también la utilidad auxiliar [Fénix Transcriptor](tools/fenix-transcriptor/README.md), separada de la validación de infraestructura.
+
 ## Alcance
 
 El proyecto se desarrollará por fases:
@@ -44,15 +53,15 @@ El proyecto se desarrollará por fases:
 
 ## Estado actual
 
-🟡 **En desarrollo — fase de diseño y documentación inicial.**
+🟡 **En desarrollo — diseño inicial y guía de reproducción documentados; validación de infraestructura pendiente.**
 
 | Elemento | Estado |
 |---|---|
 | Repositorio y licencia | Completado |
 | Escenario ficticio | Completado |
-| Arquitectura inicial | En preparación |
-| Laboratorios reproducibles | Pendiente |
-| Evidencias y pruebas | Pendiente |
+| Arquitectura inicial | Diseño documentado |
+| Laboratorios reproducibles | Guía LAB 01–03 documentada; ejecución pendiente. LAB 04–06 planificados. |
+| Evidencias y pruebas | Criterios definidos; resultados de ejecución pendientes |
 | Integración con Azure | Planificada |
 
 Los elementos planificados no se presentan como implementados. Cada laboratorio cambiará de estado únicamente después de ejecutarlo y verificarlo.
@@ -103,6 +112,12 @@ Debian Linux · Samba Active Directory · DNS · Windows · Bash · PowerShell �
 ## Autor
 
 **Felipe Ruiz** — Soporte TI, redes e infraestructura, en formación continua hacia administración y arquitectura de soluciones Azure.
+
+## English summary
+
+Fénix Infra Lab documents a fictional small-business infrastructure scenario using Debian Linux, Samba Active Directory, DNS and Windows clients. It includes a reproducible lab guide and explicit acceptance criteria for identity and network troubleshooting. File services, auditing, backup/recovery and a future Azure hybrid design remain planned. This is a learning lab, not a claim of a verified production deployment.
+
+[Architecture](docs/arquitectura/arquitectura-inicial.md) · [Lab guide](labs/README.md)
 
 ## Licencia
 
